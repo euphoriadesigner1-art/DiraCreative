@@ -1,18 +1,18 @@
 /**
  * ─────────────────────────────────────────────────────────────
- *  DIRA AI — site content
+ *  DIRA Creative — site content
  *  Edit the text below to change what the website says.
  *  Anything marked TODO is a placeholder you should replace.
  * ─────────────────────────────────────────────────────────────
  */
 
 export const site = {
-  brand: "DIRA AI",
+  brand: "DIRA Creative",
   tagline: "AI Fashion Film Studio",
   /** The small line under DIRA in the logo. */
   logoSubline: "Creative",
   description:
-    "DIRA AI creates AI-generated fashion films, campaigns and digital models for fashion brands and designers.",
+    "DIRA Creative makes AI-generated fashion films, campaigns and digital models for fashion brands and designers.",
 
   // ── About ──────────────────────────────────────────────────
   founder: {
@@ -24,7 +24,7 @@ export const site = {
       "I'm a creative director working where fashion meets artificial intelligence.", // TODO
     story: [
       // TODO: rewrite in your own words
-      "DIRA AI began with a simple question: what if a fashion film could be imagined without the limits of a set, a budget or a location? Today I build cinematic AI campaigns, lookbook films and digital models for labels who want to be seen first.",
+      "DIRA Creative began with a simple question: what if a fashion film could be imagined without the limits of a set, a budget or a location? Today I build cinematic AI campaigns, lookbook films and digital models for labels who want to be seen first.",
       "Every piece starts with your brand: its silhouettes, its fabrics, its mood. I combine an art director's eye with the newest generative tools to produce imagery that feels crafted, not generated, and delivered in days rather than months.",
     ],
     principles: [

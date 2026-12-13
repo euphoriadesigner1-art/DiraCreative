@@ -10,7 +10,7 @@ export default function NotFound() {
           <h1 className="display hero__title">
             This page has <em>moved on</em>.
           </h1>
-          <a href="/" className="btn">Back to DIRA AI</a>
+          <a href="/" className="btn">Back to DIRA Creative</a>
         </div>
       </main>
     </>

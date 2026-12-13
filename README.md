@@ -1,6 +1,6 @@
-# DIRA AI website
+# DIRA Creative website
 
-Portfolio site for DIRA AI: AI fashion films, campaigns and other AI work, with an About section, Services and a Contact section.
+Portfolio site for DIRA Creative: AI fashion films, campaigns and other AI work, with an About section, Services and a Contact section.
 You manage it from a private Studio at `/admin`.
 
 ## 1. Fill in your details
@@ -33,7 +33,7 @@ For your portrait, put a photo at `public/portrait.jpg` and set `portrait: "/por
 4. Deploy. To use your own domain, go to Vercel → Project → **Settings → Domains**, add it and follow the DNS instructions.
 
 > **Contact form email:** until you verify your domain in Resend, messages can only be sent to the email you registered with. That's fine, because they're coming to you.
-> After verifying, set `CONTACT_FROM_EMAIL` to something like `DIRA AI <studio@yourdomain.com>`.
+> After verifying, set `CONTACT_FROM_EMAIL` to something like `DIRA Creative <studio@yourdomain.com>`.
 
 ## 4. Upload your work
 
