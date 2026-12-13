@@ -1,5 +1,6 @@
 "use client";
 
+import Logo from "@/components/Logo";
 import { useState } from "react";
 
 export default function AdminLogin({ configured }: { configured: boolean }) {
@@ -25,7 +26,7 @@ export default function AdminLogin({ configured }: { configured: boolean }) {
   return (
     <div className="adm adm-center">
       <form className="adm-card" onSubmit={onSubmit}>
-        <div className="adm-mark">DIRA<sup>AI</sup></div>
+        <div className="adm-mark"><Logo size="30px" /></div>
         <h1>Studio</h1>
         {!configured ? (
           <p>

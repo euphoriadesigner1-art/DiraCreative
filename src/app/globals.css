@@ -12,6 +12,8 @@
   --line: rgba(20, 18, 16, 0.12);
   --line-light: rgba(244, 240, 232, 0.16);
   --champagne: #a88b5c;
+  --gold: #b8945e;
+  --gold-foil: linear-gradient(176deg, #e2c48f 0%, #c29d63 38%, #9c7642 62%, #caa86f 100%);
 
   --serif: var(--font-serif), "Cormorant Garamond", Georgia, serif;
   --sans: var(--font-sans), "Jost", system-ui, sans-serif;
@@ -259,23 +261,64 @@ button:hover .arrow {
   justify-content: space-between;
 }
 
-.wordmark {
+/* ── Logo ─────────────────────────────────
+   DIRA in a wide, high-contrast serif over a ruled "— CREATIVE —" line.
+   Everything is sized in em, so one font-size scales the whole lockup. */
+
+.logo {
   display: inline-flex;
-  align-items: flex-start;
-  gap: 6px;
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 26px;
-  letter-spacing: 0.32em;
+  flex-direction: column;
+  align-items: stretch;
   line-height: 1;
+  color: var(--ink);
 }
 
-.wordmark sup {
-  font-family: var(--sans);
-  font-size: 9px;
+.logo__word {
+  font-family: var(--serif);
   font-weight: 500;
-  letter-spacing: 0.2em;
-  margin-top: 2px;
+  font-size: 1em;
+  letter-spacing: 0.075em;
+  margin-right: -0.075em; /* cancel trailing tracking so the rules centre */
+  line-height: 0.78;
+  padding-top: 0.04em;
+}
+
+.logo__sub {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-top: 0.24em;
+  font-family: var(--sans);
+  font-size: max(0.2em, 7.5px);
+  font-weight: 500;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.logo__sub > span {
+  margin-right: -0.5em;
+}
+
+.logo__sub i {
+  flex: 1;
+  min-width: 0.8em;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.logo--compact .logo__word { line-height: 0.85; }
+
+.logo--ivory { color: var(--ivory); }
+
+.logo--gold { color: var(--gold); }
+
+.logo--gold .logo__word {
+  background: var(--gold-foil);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .nav {
@@ -1273,16 +1316,10 @@ a.channel:hover {
 }
 
 .footer__mark {
-  font-family: var(--serif);
-  font-weight: 300;
-  font-size: clamp(80px, 21vw, 340px);
-  letter-spacing: 0.06em;
-  line-height: 0.85;
-  text-align: center;
+  display: flex;
+  justify-content: center;
   border-top: 1px solid var(--line-light);
-  padding-top: 56px;
-  margin: 0;
-  color: rgba(244, 240, 232, 0.92);
+  padding-top: clamp(56px, 8vw, 100px);
 }
 
 .footer__row {

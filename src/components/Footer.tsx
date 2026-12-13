@@ -1,13 +1,14 @@
 import { site } from "@/lib/site";
+import Logo from "./Logo";
 
 export default function Footer() {
   const c = site.contact;
   return (
     <footer className="footer">
       <div className="container">
-        <p className="footer__mark" aria-hidden="true">
-          DIRA
-        </p>
+        <div className="footer__mark">
+          <Logo tone="gold" size="clamp(72px, 17vw, 280px)" />
+        </div>
         <div className="footer__row">
           <span>
             © {new Date().getFullYear()} {site.brand}

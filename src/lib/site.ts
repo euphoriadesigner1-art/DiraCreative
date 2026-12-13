@@ -9,12 +9,14 @@
 export const site = {
   brand: "DIRA AI",
   tagline: "AI Fashion Film Studio",
+  /** The small line under DIRA in the logo. */
+  logoSubline: "Creative",
   description:
     "DIRA AI creates AI-generated fashion films, campaigns and digital models for fashion brands and designers.",
 
   // ── About ──────────────────────────────────────────────────
   founder: {
-    name: "Your Name", // TODO: your name
+    name: "Chidera Nweke", // TODO: your name
     role: "Founder & Creative Director",
     // TODO: put a portrait in the /public folder (e.g. public/portrait.jpg) and set "/portrait.jpg"
     portrait: "",

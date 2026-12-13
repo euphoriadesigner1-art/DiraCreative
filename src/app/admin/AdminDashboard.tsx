@@ -1,5 +1,6 @@
 "use client";
 
+import Logo from "@/components/Logo";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Category, SiteData, Video } from "@/lib/types";
 import { CLOUD_NAME, formatDuration, posterUrl } from "@/lib/media";
@@ -225,7 +226,7 @@ export default function AdminDashboard({ initial }: { initial: SiteData }) {
   return (
     <div className="adm">
       <header className="adm-top">
-        <div className="adm-mark">DIRA<sup>AI</sup> <span>Studio</span></div>
+        <div className="adm-mark"><Logo size="20px" compact /> <span>Studio</span></div>
         <div className="adm-top__actions">
           <a href="/" target="_blank" className="adm-link">View site ↗</a>
           <button

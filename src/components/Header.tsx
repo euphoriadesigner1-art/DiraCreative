@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
+import Logo from "./Logo";
 
 const LINKS = [
   { href: "/#work", label: "Work" },
@@ -10,12 +11,8 @@ const LINKS = [
   { href: "/#contact", label: "Contact" },
 ];
 
-export function Wordmark() {
-  return (
-    <span className="wordmark" aria-label={site.brand}>
-      DIRA<sup>AI</sup>
-    </span>
-  );
+export function Wordmark({ tone = "ink" }: { tone?: "ink" | "gold" }) {
+  return <Logo tone={tone} size="29px" />;
 }
 
 export default function Header() {
@@ -58,7 +55,7 @@ export default function Header() {
 
       <div id="mobile-menu" className={`mobile-menu${open ? " is-open" : ""}`} aria-hidden={!open} inert={!open}>
         <div className="mobile-menu__top">
-          <Wordmark />
+          <Wordmark tone="gold" />
           <button className="menu-btn" style={{ display: "inline-block" }} onClick={() => setOpen(false)}>
             Close
           </button>

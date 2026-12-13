@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#141210"/><text x="32" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#f4f0e8">D</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2c48f"/><stop offset=".45" stop-color="#c29d63"/><stop offset=".7" stop-color="#9c7642"/><stop offset="1" stop-color="#caa86f"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#141210"/>
+  <text x="32" y="45" text-anchor="middle" font-family="'Cormorant Garamond', 'Times New Roman', Georgia, serif" font-weight="500" font-size="42" fill="url(#g)">D</text>
+  <rect x="18" y="51" width="28" height="1.2" fill="#b8945e" opacity=".8"/>
+</svg>

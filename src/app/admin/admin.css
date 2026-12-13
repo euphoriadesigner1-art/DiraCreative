@@ -39,18 +39,14 @@
 .adm-card p { color: var(--stone); margin: 0 0 8px; line-height: 1.6; }
 
 .adm-mark {
-  font-family: var(--serif);
-  font-size: 22px;
-  letter-spacing: 0.3em;
+  display: flex;
+  align-items: center;
+  gap: 4px;
 }
 
-.adm-mark sup {
-  font-family: var(--sans);
-  font-size: 8px;
-  letter-spacing: 0.2em;
-}
+.adm-card .adm-mark { margin-bottom: 20px; }
 
-.adm-mark span {
+.adm-mark > span {
   font-family: var(--sans);
   font-size: 11px;
   letter-spacing: 0.24em;
