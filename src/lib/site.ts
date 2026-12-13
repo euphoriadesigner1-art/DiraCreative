@@ -65,9 +65,9 @@ export const site = {
   // ── Contact ────────────────────────────────────────────────
   contact: {
     email: "hello@example.com", // TODO: your email
-    whatsapp: "", // TODO: number in international format, digits only, e.g. 2348012345678
+    whatsapp: "2348108396034", // international format, digits only
     instagram: "", // TODO: full link, e.g. https://instagram.com/yourhandle
-    tiktok: "", // TODO: full link, e.g. https://tiktok.com/@yourhandle
+    tiktok: "https://www.tiktok.com/@styledbydira",
     calendly: "", // TODO: your booking link, e.g. https://calendly.com/yourname/discovery
     location: "Available worldwide", // TODO (optional): e.g. "Lagos · Working worldwide"
   },
