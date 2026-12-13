@@ -18,8 +18,8 @@ export const site = {
   founder: {
     name: "Chidera Nweke", // TODO: your name
     role: "Founder & Creative Director",
-    // TODO: put a portrait in the /public folder (e.g. public/portrait.jpg) and set "/portrait.jpg"
-    portrait: "",
+    // Portrait lives at public/portrait.jpg
+    portrait: "/portrait.jpg",
     intro:
       "I'm a creative director working where fashion meets artificial intelligence.", // TODO
     story: [
